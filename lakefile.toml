@@ -1,0 +1,23 @@
+name = "JSP780"
+version = "1.0.0"
+defaultTargets = ["Original"]
+moreLeanArgs = ["-s65536", "-j1"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "d13f23b723b8a846827a245b89c10fc7d3f11612"
+
+[[lean_lib]]
+name = "OAI"
+leanOptions = {autoImplicit = false}
+
+[[lean_lib]]
+name = "Fast780"
+precompileModules = true
+moreLeancArgs = ["-O3"]
+
+[[lean_lib]]
+name = "Original"
+roots = ["Original", "Erdos939PowerfulSums", "Height780", "Bridge780", "Reduction", "Classification780", "Generate780", "Sound780", "Finite74", "Conditional780", "Statement780", "Smoke"]
+globs = ["Original", "Erdos939PowerfulSums.+", "Height780", "Bridge780", "Reduction", "Classification780", "Generate780", "Sound780", "Finite74", "Conditional780", "Statement780", "Smoke"]

@@ -1,0 +1,9 @@
+# Provenance
+
+* The modules in `OAI/` are unmodified Lean sources from [OpenAI/math](https://github.com/openai/math/tree/d8a83e95f2784780115951f4e26343f0de305676/lean), licensed under Apache 2.0. The 809 modules used here are the dependency closure of the imports of `Height780.lean`. The repository includes their Git blob IDs and import lists in `closure.json`. The local specialization `Height780` has a separate entry in that file.
+* The three modules in `Erdos939PowerfulSums/` are unmodified files from [Eonwoo Yoo's formalization](https://github.com/yooeonwoo/erdos-939-powerful-sums-lean/tree/d4a97c124f33bdfcbfa65845efa90663490f3a1a/Erdos939PowerfulSums), licensed under Apache 2.0. They supply the definitions, elementary lemmas and the infinitude result for r ≥ 6.
+* The definitions originate in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures/blob/c0f6fdc879dd6ec0262d868877b2ce17591d22aa/FormalConjectures/ErdosProblems/939.lean), © 2025 The Formal Conjectures Authors, Apache 2.0. The proof of `five` in `Reduction.lean` adapts the formalized example to the local namespace and proof structure.
+* [Erdős Problem 939](https://www.erdosproblems.com/939) records Stijn Cambie's example for r = 5. The [discussion](https://www.erdosproblems.com/forum/thread/939#post-6640) credits the binomial construction for the larger values to GPT-5.5 Pro prompted by Liam Price.
+* OpenAI's [Beal’s conjecture and primes of order three](https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf), Corollary 7.3, gives the mathematical exclusion of primitive fourth-full triples. This proof uses the formal height estimate and supplies a separate, executable finite exclusion with a Lean soundness theorem.
+
+See [LICENSE.dependencies](LICENSE.dependencies) for the Apache 2.0 terms governing these source dependencies.
