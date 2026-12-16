@@ -1,0 +1,156 @@
+import Sq000
+import Sq001
+import Sq002
+import Sq003
+import Sq004
+import Sq005
+import Sq006
+import Sq007
+import Sq008
+import Sq009
+import Sq010
+import Sq011
+import Sq012
+import Sq013
+import Sq014
+import Sq015
+import Sq016
+import Sq017
+import Sq018
+import Sq019
+import Sq020
+import Sq021
+import Sq022
+import Sq023
+import Sq024
+import Sq025
+import Sq026
+import Sq027
+import Sq028
+import Sq029
+import Sq030
+import Sq031
+import Sq032
+import Sq033
+import Sq034
+import Sq035
+import Sq036
+import Sq037
+import Sq038
+import Sq039
+import Sq040
+import Sq041
+import Sq042
+import Sq043
+import Sq044
+import Sq045
+import Sq046
+import Sq047
+import Sq048
+import Sq049
+import Sq050
+import Sq051
+import Sq052
+import Sq053
+import Sq054
+import Sq055
+import Sq056
+import Sq057
+import Sq058
+import Sq059
+import Sq060
+import Sq061
+import Sq062
+import Sq063
+import Sq064
+import Sq065
+import Sq066
+import Sq067
+import Sq068
+import Sq069
+import Sq070
+import Sq071
+import Sq072
+import Sq073
+import Sq074
+import Sq075
+import Sq076
+import Sq077
+import Sq078
+import Sq079
+import Sq080
+import Sq081
+import Sq082
+import Sq083
+import Sq084
+import Sq085
+import Sq086
+import Sq087
+import Sq088
+import Sq089
+import Sq090
+import Sq091
+import Sq092
+import Sq093
+import Sq094
+import Sq095
+import Sq096
+import Sq097
+import Sq098
+import Sq099
+import Sq100
+import Sq101
+import Sq102
+import Sq103
+import Sq104
+import Sq105
+import Sq106
+import Sq107
+import Sq108
+import Sq109
+import Sq110
+import Sq111
+import Sq112
+import Sq113
+import Sq114
+import Sq115
+import Sq116
+import Sq117
+import Sq118
+import Sq119
+import Sq120
+import Sq121
+import Sq122
+import Sq123
+import Sq124
+import Sq125
+import Sq126
+import Sq127
+import Sq128
+import Sq129
+import Sq130
+import Sq131
+import Sq132
+import Sq133
+import Sq134
+import Sq135
+import Sq136
+import Sq137
+import Sq138
+import Sq139
+
+namespace SqLite
+set_option maxRecDepth 20000
+set_option maxHeartbeats 6000000
+
+private theorem joinRows {a b : List Nat} (left : run a es = true)
+    (right : run b es = true) : run (a ++ b) es = true := by
+  unfold run at *
+  simp only [List.all_append,left,right,Bool.and_self]
+
+theorem checked : run ts es = true := by
+  have h := (joinRows (joinRows (joinRows (joinRows (joinRows (joinRows (joinRows sq000 sq001) (joinRows sq002 sq003)) (joinRows (joinRows sq004 sq005) (joinRows sq006 sq007))) (joinRows (joinRows (joinRows sq008 sq009) (joinRows sq010 sq011)) (joinRows (joinRows sq012 sq013) (joinRows sq014 (joinRows sq015 sq016))))) (joinRows (joinRows (joinRows (joinRows sq017 sq018) (joinRows sq019 sq020)) (joinRows (joinRows sq021 sq022) (joinRows sq023 (joinRows sq024 sq025)))) (joinRows (joinRows (joinRows sq026 sq027) (joinRows sq028 sq029)) (joinRows (joinRows sq030 sq031) (joinRows sq032 (joinRows sq033 sq034)))))) (joinRows (joinRows (joinRows (joinRows (joinRows sq035 sq036) (joinRows sq037 sq038)) (joinRows (joinRows sq039 sq040) (joinRows sq041 sq042))) (joinRows (joinRows (joinRows sq043 sq044) (joinRows sq045 sq046)) (joinRows (joinRows sq047 sq048) (joinRows sq049 (joinRows sq050 sq051))))) (joinRows (joinRows (joinRows (joinRows sq052 sq053) (joinRows sq054 sq055)) (joinRows (joinRows sq056 sq057) (joinRows sq058 (joinRows sq059 sq060)))) (joinRows (joinRows (joinRows sq061 sq062) (joinRows sq063 sq064)) (joinRows (joinRows sq065 sq066) (joinRows sq067 (joinRows sq068 sq069))))))) (joinRows (joinRows (joinRows (joinRows (joinRows (joinRows sq070 sq071) (joinRows sq072 sq073)) (joinRows (joinRows sq074 sq075) (joinRows sq076 sq077))) (joinRows (joinRows (joinRows sq078 sq079) (joinRows sq080 sq081)) (joinRows (joinRows sq082 sq083) (joinRows sq084 (joinRows sq085 sq086))))) (joinRows (joinRows (joinRows (joinRows sq087 sq088) (joinRows sq089 sq090)) (joinRows (joinRows sq091 sq092) (joinRows sq093 (joinRows sq094 sq095)))) (joinRows (joinRows (joinRows sq096 sq097) (joinRows sq098 sq099)) (joinRows (joinRows sq100 sq101) (joinRows sq102 (joinRows sq103 sq104)))))) (joinRows (joinRows (joinRows (joinRows (joinRows sq105 sq106) (joinRows sq107 sq108)) (joinRows (joinRows sq109 sq110) (joinRows sq111 sq112))) (joinRows (joinRows (joinRows sq113 sq114) (joinRows sq115 sq116)) (joinRows (joinRows sq117 sq118) (joinRows sq119 (joinRows sq120 sq121))))) (joinRows (joinRows (joinRows (joinRows sq122 sq123) (joinRows sq124 sq125)) (joinRows (joinRows sq126 sq127) (joinRows sq128 (joinRows sq129 sq130)))) (joinRows (joinRows (joinRows sq131 sq132) (joinRows sq133 sq134)) (joinRows (joinRows sq135 sq136) (joinRows sq137 (joinRows sq138 sq139))))))))
+  exact h
+
+#print axioms checked
+end SqLite

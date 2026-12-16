@@ -1,0 +1,129 @@
+import Plan2R3T2
+import Data2R3T2
+namespace Erdos939.Cover
+open Stream74
+set_option maxRecDepth 300000
+set_option maxHeartbeats 1000000000
+theorem Table2R3T2p0 : Stream74.run (some (243,8637158633506438433,8637158633506437921,1025)) Row2R3T2p0 (none,Plan2R3T2c0) = true := by decide +kernel
+theorem Table2R3T2p1 : Stream74.run (some (243,8637158633506438433,8637158633506437409,2049)) Row2R3T2p1 ((some (243,8637158633506438433,8637158633506437921,1025)),[]) = true := by decide +kernel
+theorem Table2R3T2p2 : Stream74.run (some (243,8637158633506438433,8637158633506436897,3073)) Row2R3T2p2 ((some (243,8637158633506438433,8637158633506437409,2049)),[]) = true := by decide +kernel
+theorem Table2R3T2p3 : Stream74.run (some (243,8637158633506438433,8637158633506436385,4097)) Row2R3T2p3 ((some (243,8637158633506438433,8637158633506436897,3073)),[]) = true := by decide +kernel
+theorem Table2R3T2p4 : Stream74.run (some (243,8637158633506438433,8637158633506435873,5121)) Row2R3T2p4 ((some (243,8637158633506438433,8637158633506436385,4097)),[]) = true := by decide +kernel
+theorem Table2R3T2p5 : Stream74.run (some (243,8637158633506438433,8637158633506435361,6145)) Row2R3T2p5 ((some (243,8637158633506438433,8637158633506435873,5121)),[]) = true := by decide +kernel
+theorem Table2R3T2p6 : Stream74.run (some (243,8637158633506438433,8637158633506434849,7169)) Row2R3T2p6 ((some (243,8637158633506438433,8637158633506435361,6145)),[]) = true := by decide +kernel
+theorem Table2R3T2p7 : Stream74.run (some (243,8637158633506438433,8637158633506434337,8193)) Row2R3T2p7 ((some (243,8637158633506438433,8637158633506434849,7169)),[]) = true := by decide +kernel
+theorem Table2R3T2p8 : Stream74.run (some (243,8637158633506438433,8637158633506433825,9217)) Row2R3T2p8 ((some (243,8637158633506438433,8637158633506434337,8193)),[]) = true := by decide +kernel
+theorem Table2R3T2p9 : Stream74.run (some (243,8637158633506438433,8637158633506433313,10241)) Row2R3T2p9 ((some (243,8637158633506438433,8637158633506433825,9217)),[]) = true := by decide +kernel
+theorem Table2R3T2p10 : Stream74.run (some (243,8637158633506438433,8637158633506432801,11265)) Row2R3T2p10 ((some (243,8637158633506438433,8637158633506433313,10241)),[]) = true := by decide +kernel
+theorem Table2R3T2p11 : Stream74.run (some (243,8637158633506438433,8637158633506432289,12289)) Row2R3T2p11 ((some (243,8637158633506438433,8637158633506432801,11265)),[]) = true := by decide +kernel
+theorem Table2R3T2p12 : Stream74.run (some (243,8637158633506438433,8637158633506431777,13313)) Row2R3T2p12 ((some (243,8637158633506438433,8637158633506432289,12289)),[]) = true := by decide +kernel
+theorem Table2R3T2p13 : Stream74.run (some (243,8637158633506438433,8637158633506431265,14337)) Row2R3T2p13 ((some (243,8637158633506438433,8637158633506431777,13313)),[]) = true := by decide +kernel
+theorem Table2R3T2p14 : Stream74.run (some (243,8637158633506438433,8637158633506430753,15361)) Row2R3T2p14 ((some (243,8637158633506438433,8637158633506431265,14337)),[]) = true := by decide +kernel
+theorem Table2R3T2p15 : Stream74.run (some (243,8637158633506438433,8637158633506430241,16385)) Row2R3T2p15 ((some (243,8637158633506438433,8637158633506430753,15361)),[]) = true := by decide +kernel
+theorem Table2R3T2p16 : Stream74.run (some (243,8637158633506438433,8637158633506429729,17409)) Row2R3T2p16 ((some (243,8637158633506438433,8637158633506430241,16385)),[]) = true := by decide +kernel
+theorem Table2R3T2p17 : Stream74.run (some (243,8637158633506438433,8637158633506429217,18433)) Row2R3T2p17 ((some (243,8637158633506438433,8637158633506429729,17409)),[]) = true := by decide +kernel
+theorem Table2R3T2p18 : Stream74.run (some (243,8637158633506438433,8637158633506428705,19457)) Row2R3T2p18 ((some (243,8637158633506438433,8637158633506429217,18433)),[]) = true := by decide +kernel
+theorem Table2R3T2p19 : Stream74.run (some (243,8637158633506438433,8637158633506428193,20481)) Row2R3T2p19 ((some (243,8637158633506438433,8637158633506428705,19457)),[]) = true := by decide +kernel
+theorem Table2R3T2p20 : Stream74.run (some (243,8637158633506438433,8637158633506427681,21505)) Row2R3T2p20 ((some (243,8637158633506438433,8637158633506428193,20481)),[]) = true := by decide +kernel
+theorem Table2R3T2p21 : Stream74.run (some (243,8637158633506438433,8637158633506427169,22529)) Row2R3T2p21 ((some (243,8637158633506438433,8637158633506427681,21505)),[]) = true := by decide +kernel
+theorem Table2R3T2p22 : Stream74.run (some (243,8637158633506438433,8637158633506426657,23553)) Row2R3T2p22 ((some (243,8637158633506438433,8637158633506427169,22529)),[]) = true := by decide +kernel
+theorem Table2R3T2p23 : Stream74.run (some (243,8637158633506438433,8637158633506426145,24577)) Row2R3T2p23 ((some (243,8637158633506438433,8637158633506426657,23553)),[]) = true := by decide +kernel
+theorem Table2R3T2p24 : Stream74.run (some (243,8637158633506438433,8637158633506425633,25601)) Row2R3T2p24 ((some (243,8637158633506438433,8637158633506426145,24577)),[]) = true := by decide +kernel
+theorem Table2R3T2p25 : Stream74.run (some (243,8637158633506438433,8637158633506425121,26625)) Row2R3T2p25 ((some (243,8637158633506438433,8637158633506425633,25601)),[]) = true := by decide +kernel
+theorem Table2R3T2p26 : Stream74.run (some (243,8637158633506438433,8637158633506424609,27649)) Row2R3T2p26 ((some (243,8637158633506438433,8637158633506425121,26625)),[]) = true := by decide +kernel
+theorem Table2R3T2p27 : Stream74.run (some (243,8637158633506438433,8637158633506424097,28673)) Row2R3T2p27 ((some (243,8637158633506438433,8637158633506424609,27649)),[]) = true := by decide +kernel
+theorem Table2R3T2p28 : Stream74.run (some (243,8637158633506438433,8637158633506423585,29697)) Row2R3T2p28 ((some (243,8637158633506438433,8637158633506424097,28673)),[]) = true := by decide +kernel
+theorem Table2R3T2p29 : Stream74.run (some (243,8637158633506438433,8637158633506423073,30721)) Row2R3T2p29 ((some (243,8637158633506438433,8637158633506423585,29697)),[]) = true := by decide +kernel
+theorem Table2R3T2p30 : Stream74.run (some (243,8637158633506438433,8637158633506422561,31745)) Row2R3T2p30 ((some (243,8637158633506438433,8637158633506423073,30721)),[]) = true := by decide +kernel
+theorem Table2R3T2p31 : Stream74.run (some (243,8637158633506438433,8637158633506422049,32769)) Row2R3T2p31 ((some (243,8637158633506438433,8637158633506422561,31745)),[]) = true := by decide +kernel
+theorem Table2R3T2p32 : Stream74.run (some (243,8637158633506438433,8637158633506421537,33793)) Row2R3T2p32 ((some (243,8637158633506438433,8637158633506422049,32769)),[]) = true := by decide +kernel
+theorem Table2R3T2p33 : Stream74.run (some (243,8637158633506438433,8637158633506421025,34817)) Row2R3T2p33 ((some (243,8637158633506438433,8637158633506421537,33793)),[]) = true := by decide +kernel
+theorem Table2R3T2p34 : Stream74.run (some (243,8637158633506438433,8637158633506420513,35841)) Row2R3T2p34 ((some (243,8637158633506438433,8637158633506421025,34817)),[]) = true := by decide +kernel
+theorem Table2R3T2p35 : Stream74.run (some (243,8637158633506438433,8637158633506420001,36865)) Row2R3T2p35 ((some (243,8637158633506438433,8637158633506420513,35841)),[]) = true := by decide +kernel
+theorem Table2R3T2p36 : Stream74.run (some (243,8637158633506438433,8637158633506419489,37889)) Row2R3T2p36 ((some (243,8637158633506438433,8637158633506420001,36865)),[]) = true := by decide +kernel
+theorem Table2R3T2p37 : Stream74.run (some (243,8637158633506438433,8637158633506418977,38913)) Row2R3T2p37 ((some (243,8637158633506438433,8637158633506419489,37889)),[]) = true := by decide +kernel
+theorem Table2R3T2p38 : Stream74.run (some (243,8637158633506438433,8637158633506418465,39937)) Row2R3T2p38 ((some (243,8637158633506438433,8637158633506418977,38913)),[]) = true := by decide +kernel
+theorem Table2R3T2p39 : Stream74.run (some (243,8637158633506438433,8637158633506417953,40961)) Row2R3T2p39 ((some (243,8637158633506438433,8637158633506418465,39937)),[]) = true := by decide +kernel
+theorem Table2R3T2p40 : Stream74.run (some (243,8637158633506438433,8637158633506417441,41985)) Row2R3T2p40 ((some (243,8637158633506438433,8637158633506417953,40961)),[]) = true := by decide +kernel
+theorem Table2R3T2p41 : Stream74.run (some (243,8637158633506438433,8637158633506416929,43009)) Row2R3T2p41 ((some (243,8637158633506438433,8637158633506417441,41985)),[]) = true := by decide +kernel
+theorem Table2R3T2p42 : Stream74.run (some (243,8637158633506438433,8637158633506416417,44033)) Row2R3T2p42 ((some (243,8637158633506438433,8637158633506416929,43009)),[]) = true := by decide +kernel
+theorem Table2R3T2p43 : Stream74.run (some (243,8637158633506438433,8637158633506415905,45057)) Row2R3T2p43 ((some (243,8637158633506438433,8637158633506416417,44033)),[]) = true := by decide +kernel
+theorem Table2R3T2p44 : Stream74.run (some (243,8637158633506438433,8637158633506415393,46081)) Row2R3T2p44 ((some (243,8637158633506438433,8637158633506415905,45057)),[]) = true := by decide +kernel
+theorem Table2R3T2p45 : Stream74.run (some (243,8637158633506438433,8637158633506414881,47105)) Row2R3T2p45 ((some (243,8637158633506438433,8637158633506415393,46081)),[]) = true := by decide +kernel
+theorem Table2R3T2p46 : Stream74.run (some (243,8637158633506438433,8637158633506414369,48129)) Row2R3T2p46 ((some (243,8637158633506438433,8637158633506414881,47105)),[]) = true := by decide +kernel
+theorem Table2R3T2p47 : Stream74.run (some (243,8637158633506438433,8637158633506413857,49153)) Row2R3T2p47 ((some (243,8637158633506438433,8637158633506414369,48129)),[]) = true := by decide +kernel
+theorem Table2R3T2p48 : Stream74.run (some (243,8637158633506438433,8637158633506413345,50177)) Row2R3T2p48 ((some (243,8637158633506438433,8637158633506413857,49153)),[]) = true := by decide +kernel
+theorem Table2R3T2p49 : Stream74.run (some (243,8637158633506438433,8637158633506412833,51201)) Row2R3T2p49 ((some (243,8637158633506438433,8637158633506413345,50177)),[]) = true := by decide +kernel
+theorem Table2R3T2p50 : Stream74.run (some (243,8637158633506438433,8637158633506412321,52225)) Row2R3T2p50 ((some (243,8637158633506438433,8637158633506412833,51201)),[]) = true := by decide +kernel
+theorem Table2R3T2p51 : Stream74.run (some (243,8637158633506438433,8637158633506411809,53249)) Row2R3T2p51 ((some (243,8637158633506438433,8637158633506412321,52225)),[]) = true := by decide +kernel
+theorem Table2R3T2p52 : Stream74.run (some (2476099,21132188330073,21132188330043,61)) Row2R3T2p52 ((some (243,8637158633506438433,8637158633506411809,53249)),Plan2R3T2c52) = true := by decide +kernel
+theorem Table2R3T2p53 : Stream74.run (some (2476099,21132188330073,21132188329531,1085)) Row2R3T2p53 ((some (2476099,21132188330073,21132188330043,61)),[]) = true := by decide +kernel
+theorem Table2R3T2p54 : Stream74.run (some (2476099,21132188330073,21132188329019,2109)) Row2R3T2p54 ((some (2476099,21132188330073,21132188329531,1085)),[]) = true := by decide +kernel
+theorem Table2R3T2p55 : Stream74.run (some (345025251,21048853549,21048853423,253)) Row2R3T2p55 ((some (2476099,21132188330073,21132188329019,2109)),Plan2R3T2c55) = true := by decide +kernel
+theorem Table2R3T2p56 : Stream74.run (some (18658757027251,4977,4974,7)) Row2R3T2p56 ((some (345025251,21048853549,21048853423,253)),Plan2R3T2c56) = true := by decide +kernel
+theorem Table2R3T2p57 : Stream74.run (some (28588707,30576691813,30576691670,287)) Row2R3T2p57 ((some (18658757027251,4977,4974,7)),Plan2R3T2c57) = true := by decide +kernel
+theorem Table2R3T2p58 : Stream74.run none Row2R3T2p58 ((some (28588707,30576691813,30576691670,287)),Plan2R3T2c58) = true := by decide +kernel
+theorem checkedRow2R3T2 : values 2 3 2 = Row2R3T2 := by
+  exact assemble certifiedPlan2R3T2 (
+    Chain.link Table2R3T2p0 (
+    Chain.link Table2R3T2p1 (
+    Chain.link Table2R3T2p2 (
+    Chain.link Table2R3T2p3 (
+    Chain.link Table2R3T2p4 (
+    Chain.link Table2R3T2p5 (
+    Chain.link Table2R3T2p6 (
+    Chain.link Table2R3T2p7 (
+    Chain.link Table2R3T2p8 (
+    Chain.link Table2R3T2p9 (
+    Chain.link Table2R3T2p10 (
+    Chain.link Table2R3T2p11 (
+    Chain.link Table2R3T2p12 (
+    Chain.link Table2R3T2p13 (
+    Chain.link Table2R3T2p14 (
+    Chain.link Table2R3T2p15 (
+    Chain.link Table2R3T2p16 (
+    Chain.link Table2R3T2p17 (
+    Chain.link Table2R3T2p18 (
+    Chain.link Table2R3T2p19 (
+    Chain.link Table2R3T2p20 (
+    Chain.link Table2R3T2p21 (
+    Chain.link Table2R3T2p22 (
+    Chain.link Table2R3T2p23 (
+    Chain.link Table2R3T2p24 (
+    Chain.link Table2R3T2p25 (
+    Chain.link Table2R3T2p26 (
+    Chain.link Table2R3T2p27 (
+    Chain.link Table2R3T2p28 (
+    Chain.link Table2R3T2p29 (
+    Chain.link Table2R3T2p30 (
+    Chain.link Table2R3T2p31 (
+    Chain.link Table2R3T2p32 (
+    Chain.link Table2R3T2p33 (
+    Chain.link Table2R3T2p34 (
+    Chain.link Table2R3T2p35 (
+    Chain.link Table2R3T2p36 (
+    Chain.link Table2R3T2p37 (
+    Chain.link Table2R3T2p38 (
+    Chain.link Table2R3T2p39 (
+    Chain.link Table2R3T2p40 (
+    Chain.link Table2R3T2p41 (
+    Chain.link Table2R3T2p42 (
+    Chain.link Table2R3T2p43 (
+    Chain.link Table2R3T2p44 (
+    Chain.link Table2R3T2p45 (
+    Chain.link Table2R3T2p46 (
+    Chain.link Table2R3T2p47 (
+    Chain.link Table2R3T2p48 (
+    Chain.link Table2R3T2p49 (
+    Chain.link Table2R3T2p50 (
+    Chain.link Table2R3T2p51 (
+    Chain.link Table2R3T2p52 (
+    Chain.link Table2R3T2p53 (
+    Chain.link Table2R3T2p54 (
+    Chain.link Table2R3T2p55 (
+    Chain.link Table2R3T2p56 (
+    Chain.link Table2R3T2p57 (
+    Chain.link Table2R3T2p58 (
+      Chain.stop))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))
+#print axioms checkedRow2R3T2
+end Erdos939.Cover

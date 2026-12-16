@@ -1,14 +1,14 @@
-import Conditional780
+import Exclusion780
 import Classification780
 
-/-! Public mathematical statements for the route with native computation. -/
+/-! Public mathematical statements for the kernel-checked proof. -/
 namespace Erdos939
 
 theorem erdos_939 : ¬ (∀ r ≥ 4, (Erdos939Sums r).Nonempty) :=
-  negativeWithCompiler
+  answer780 Folded.obstruction
 
 theorem noFourFullTriple : ¬ Triple :=
-  fun h => erdos_939 (main_iff_triple.mpr h)
+  Folded.obstruction
 
 theorem existenceClassification (r : ℕ) (hr : 4 ≤ r) :
     (Erdos939Sums r).Nonempty ↔ 5 ≤ r :=
